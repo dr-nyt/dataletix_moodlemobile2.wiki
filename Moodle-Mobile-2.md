@@ -1,4 +1,3 @@
-# Moodle Mobile 2
 This repository allows you to quickly compile a custom build for the moodle mobile platform.
 
 ***
