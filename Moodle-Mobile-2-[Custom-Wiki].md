@@ -9,8 +9,7 @@ The following are a few official guides which might come in handy in case of err
 * [Moodle Mobile 2 Ionic Structure](https://docs.moodle.org/dev/Moodle_Mobile_2_(Ionic_1))
 * [Moodle Mobile Issue Tracker](https://tracker.moodle.org/projects/MOBILE/issues/MOBILE-3139?filter=allopenissues)
 
-***
-
 ## Build Guide
 [Note] Currently, only the android build has been successfully compiled and tested.
+
 There are two ways to compile the build. The easy way is to use the custom [script]() or you may choose to manually build it by following [this guide.]()
