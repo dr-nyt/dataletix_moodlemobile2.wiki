@@ -12,4 +12,4 @@ The following are a few official guides which might come in handy in case of err
 ## Build Guide
 [Note] Currently, only the android build has been successfully compiled and tested.
 
-There are two ways to compile the build. The easy way is to use the custom [script]() or you may choose to manually build it by following [this guide.]()
+There are two ways to compile the build. The easy way is to use the custom [script](https://github.com/dr-nyt/dataletix_moodlemobile2/wiki/Build-Script-Docs) or you may choose to manually build it by following [this guide.](https://github.com/dr-nyt/dataletix_moodlemobile2/wiki/Manual-Build-Docs)
