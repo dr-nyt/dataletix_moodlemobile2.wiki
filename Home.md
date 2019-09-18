@@ -1,5 +1,9 @@
 This repository allows you to quickly compile a custom build for the moodle mobile platform.
 
+You can find the guide for the script [here](https://github.com/dr-nyt/dataletix_moodlemobile2/wiki/Build-Script-Docs).
+
+If any errors occur, then feel free to drop an issue [here](https://github.com/dr-nyt/dataletix_moodlemobile2/issues).
+
 ***
 
 The following are a few official guides which might come in handy in case of errors:
